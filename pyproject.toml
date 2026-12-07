@@ -1,0 +1,14 @@
+[project]
+name = "ai-pr-reviewer"
+version = "0.1.0"
+description = "AI-powered GitHub Action that reviews pull requests with Claude"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+# Let tests import from src/ (e.g. `from reviewer.models import ...`)
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
